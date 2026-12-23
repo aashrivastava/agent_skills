@@ -1,0 +1,7 @@
+.DS_Store
+
+# Keep personal files out of the repository
+*.pdf
+*.docx
+Application Profile*
+Job Applications/
